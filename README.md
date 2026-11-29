@@ -44,3 +44,15 @@ L’épaisseur à E1 est retenue comme indicateur de la zone proximale dite « s
 Hatch, G. F., Pink, M. M., Mohr, K. J., Sethi, P. M. et Jobe, F. W. (2006). *The Effect of Tennis Racket Grip Size on Forearm Muscle Firing Patterns*. The American Journal of Sports Medicine. [DOI : 10.1177/0363546506290185](https://doi.org/10.1177/0363546506290185).
 
 Données et photographies : expérimentateur, 2026.
+
+## Licence
+
+© 2026 — [E.L]
+
+Cette étude, ses données expérimentales, ses graphiques et ses photographies
+originales sont mis à disposition sous licence
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fr).
+
+Toute réutilisation doit mentionner l'auteur, la source, la licence
+et les éventuelles modifications apportées.
+
