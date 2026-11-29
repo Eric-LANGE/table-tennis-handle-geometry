@@ -1,5 +1,7 @@
 # Géométrie d’épaisseur des manches FL
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 *Tennis de table · Étude exploratoire · 2026*
 
 L’étude porte uniquement sur l’épaisseur longitudinale (vue de profil, perpendiculairement au plan de la palette). L’évasement latéral FL (vue de face) est une dimension distincte, non étudiée ici. Sept manches de six modèles ont été mesurés ; huit raquettes équipées ont été pesées.
